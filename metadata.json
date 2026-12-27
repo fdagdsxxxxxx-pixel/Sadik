@@ -1,0 +1,6 @@
+{
+  "name": "Fire Zone — Battle Royale",
+  "description": "A 3D third-person battle royale shooter with tropical island combat, gloo walls, headshots, shrinking safe zone, airdrop loot, and smart AI opponents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
